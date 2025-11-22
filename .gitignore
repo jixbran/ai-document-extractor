@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.vscode/
+Output.xlsx
+assignment_text.txt
+data_input_text.txt
+excel_dump.txt

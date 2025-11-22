@@ -1,0 +1,6 @@
+pypdf
+pandas
+pypdf
+pandas
+openpyxl
+streamlit
